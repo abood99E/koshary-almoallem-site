@@ -1,0 +1,19 @@
+{
+  "name": "أمة لطب الأسنان — نظام المخزون والحسابات",
+  "short_name": "أمة | Umma",
+  "description": "نظام إدارة مخزون وحسابات زرعات الأسنان Mono Implant Iraq",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f9",
+  "theme_color": "#0f2148",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "/api/icon/192", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/api/icon/512", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/api/icon/192", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/api/icon/512", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

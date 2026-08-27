@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>لا يوجد اتصال بالإنترنت</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+        background: #0f2148;
+        color: #fff;
+        text-align: center;
+        padding: 24px;
+      }
+      .box { max-width: 360px; }
+      h1 { font-size: 18px; margin-bottom: 8px; }
+      p { font-size: 14px; opacity: 0.75; margin: 4px 0; }
+      button {
+        margin-top: 20px;
+        background: #fff;
+        color: #0f2148;
+        border: none;
+        border-radius: 8px;
+        padding: 10px 20px;
+        font-weight: 700;
+        font-size: 14px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h1>لا يوجد اتصال بالإنترنت</h1>
+      <p>يحتاج النظام اتصالاً بالإنترنت لعرض بيانات المخزون والحسابات المحدّثة.</p>
+      <p style="direction:ltr">No internet connection — this app needs a connection to load your data.</p>
+      <button onclick="location.reload()">إعادة المحاولة / Retry</button>
+    </div>
+  </body>
+</html>
